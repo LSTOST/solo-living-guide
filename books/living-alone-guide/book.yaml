@@ -1,0 +1,46 @@
+id: "living-alone-guide"
+title: "独居生活指南"
+subtitle: "一个人住的日常运转、安全底线与应急系统"
+version: "1.2.0"
+author: "知我实验室 / SentioLab"
+publisher: "知我实验室"
+license: "CC BY-NC-SA 4.0"
+date: "2026-08"
+language: "zh-CN"
+summary: "涵盖租房、安全、健康、预算、饮食、维修、收纳及应急处置的独居全流程实操指南。把独居生活拆成可以判断、可以执行、可以回查的动作。"
+
+design:
+  theme: "cream"
+  page_size: "A4"
+  font_serif: "Noto Serif SC"
+  font_sans: "Noto Sans SC"
+  colors:
+    paper: "#F7F2E8"
+    ink: "#20352A"
+    deep: "#143D2B"
+    muted: "#6F7D72"
+    line: "#B9C7B6"
+    accent: "#F37021"
+
+chapters:
+  - "content/00_导读.md"
+  - "content/01_独居前准备.md"
+  - "content/02_找房看房.md"
+  - "content/03_签约搬家.md"
+  - "content/04_安全系统.md"
+  - "content/05_预算采购.md"
+  - "content/06_一人食.md"
+  - "content/07_收纳清洁.md"
+  - "content/08_维修沟通.md"
+  - "content/09_生活秩序.md"
+  - "content/10_长期独居.md"
+  - "content/11_健康就医.md"
+  - "content/90_结语.md"
+  - "content/99_来源账本.md"
+
+assets_dir: "assets"
+
+outputs:
+  pdf: true
+  epub: true
+  web: true

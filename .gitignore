@@ -1,0 +1,28 @@
+# Internal Project Management & Private Vault (Do not publish)
+00_项目总控/
+10_内容生产系统/
+20_产品生产系统/
+30_数据工作区/
+40_资产库/
+50_工程资源/
+99_归档/
+AGENTS.md
+DESIGN.md
+data/
+scripts/
+index.html
+
+# Local Dev & Secrets
+.secrets/
+.venv/
+.obsidian/
+.claude/
+.impeccable/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+dist/**/tmp_*
+90_输出与临时/
+tmp/
+outputs/

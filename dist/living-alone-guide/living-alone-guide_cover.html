@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face {
+  font-family: "NotoSerifSC";
+  src: url("file:///home/runner/work/solo-living-guide/solo-living-guide/engine/fonts/NotoSerifSC-Regular-static.ttf") format("truetype");
+  font-weight: normal;
+}
+@font-face {
+  font-family: "NotoSansSC";
+  src: url("file:///home/runner/work/solo-living-guide/solo-living-guide/engine/fonts/NotoSansSC-Bold-static.ttf") format("truetype");
+  font-weight: bold;
+}
+@font-face {
+  font-family: "NotoSansSCRegular";
+  src: url("file:///home/runner/work/solo-living-guide/solo-living-guide/engine/fonts/NotoSansSC-VF.ttf") format("truetype");
+  font-weight: normal;
+}
+
+@page {
+  size: 595pt 842pt; /* A4 */
+  margin: 0;
+  background: #F7F2E8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 595pt;
+  height: 842pt;
+  background-color: #F7F2E8;
+  color: #20352A;
+  font-family: "NotoSerifSC", serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 48pt 44pt;
+  position: relative;
+  overflow: hidden;
+}
+
+.outer-border {
+  position: absolute;
+  top: 24pt;
+  left: 24pt;
+  right: 24pt;
+  bottom: 24pt;
+  border: 1pt solid #B9C7B6;
+  pointer-events: none;
+}
+
+.inner-border {
+  position: absolute;
+  top: 28pt;
+  left: 28pt;
+  right: 28pt;
+  bottom: 28pt;
+  border: 0.5pt dashed #B9C7B6;
+  pointer-events: none;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1.5pt solid #20352A;
+  padding-bottom: 14pt;
+}
+
+.header-badge {
+  font-family: "NotoSansSC", sans-serif;
+  font-size: 9pt;
+  font-weight: bold;
+  letter-spacing: 2pt;
+  color: #143D2B;
+  display: flex;
+  align-items: center;
+}
+
+.header-badge::before {
+  content: "";
+  display: inline-block;
+  width: 8pt;
+  height: 8pt;
+  background-color: #F37021;
+  border-radius: 2pt;
+  margin-right: 6pt;
+}
+
+.header-version {
+  font-family: "NotoSansSCRegular", sans-serif;
+  font-size: 8.5pt;
+  color: #6F7D72;
+  letter-spacing: 1pt;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 30pt 12pt;
+}
+
+.series-tag {
+  font-family: "NotoSansSC", sans-serif;
+  font-size: 11pt;
+  font-weight: bold;
+  color: #F37021;
+  letter-spacing: 3pt;
+  text-transform: uppercase;
+  margin-bottom: 16pt;
+}
+
+.title {
+  font-family: "NotoSerifSC", serif;
+  font-size: 38pt;
+  line-height: 1.25;
+  color: #20352A;
+  font-weight: normal;
+  letter-spacing: 1.5pt;
+  margin-bottom: 16pt;
+}
+
+.divider-line {
+  width: 60pt;
+  height: 3pt;
+  background-color: #F37021;
+  margin-bottom: 20pt;
+}
+
+.subtitle {
+  font-family: "NotoSansSCRegular", sans-serif;
+  font-size: 14pt;
+  line-height: 1.6;
+  color: #6F7D72;
+  max-width: 420pt;
+  margin-bottom: 28pt;
+}
+
+.summary-card {
+  background: rgba(220, 229, 214, 0.35);
+  border-left: 3pt solid #143D2B;
+  padding: 14pt 18pt;
+  border-radius: 0 4pt 4pt 0;
+}
+
+.summary-text {
+  font-family: "NotoSansSCRegular", sans-serif;
+  font-size: 9.5pt;
+  line-height: 1.7;
+  color: #20352A;
+}
+
+.footer {
+  border-top: 1pt solid #B9C7B6;
+  padding-top: 14pt;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 4pt;
+}
+
+.author {
+  font-family: "NotoSansSC", sans-serif;
+  font-size: 9.5pt;
+  font-weight: bold;
+  color: #143D2B;
+}
+
+.license {
+  font-family: "NotoSansSCRegular", sans-serif;
+  font-size: 8pt;
+  color: #6F7D72;
+}
+
+.footer-right {
+  text-align: right;
+  font-family: "NotoSansSCRegular", sans-serif;
+  font-size: 8pt;
+  color: #6F7D72;
+}
+</style>
+</head>
+<body>
+  <div class="outer-border"></div>
+  <div class="inner-border"></div>
+
+  <div class="header">
+    <div class="header-badge">知我实验室 · 独居生活工具</div>
+    <div class="header-version">VERSION 1.2.0 · 2026-08</div>
+  </div>
+
+  <div class="main-content">
+    <div class="series-tag">LONGFORM PUBLISHING SERIES</div>
+    <h1 class="title">独居生活指南</h1>
+    <div class="divider-line"></div>
+    <div class="subtitle">一个人住的日常运转、安全底线与应急系统</div>
+    <div class="summary-card">
+      <div class="summary-text">涵盖租房、安全、健康、预算、饮食、维修、收纳及应急处置的独居全流程实操指南。把独居生活拆成可以判断、可以执行、可以回查的动作。</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-left">
+      <div class="author">知我实验室 / SentioLab</div>
+      <div class="license">许可协议：CC BY-NC-SA 4.0</div>
+    </div>
+    <div class="footer-right">
+      <div>开源长文出版引擎自动化构建</div>
+      <div>SentioLab Open Source Publishing Engine</div>
+    </div>
+  </div>
+</body>
+</html>
