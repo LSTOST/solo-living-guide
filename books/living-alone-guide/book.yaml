@@ -1,12 +1,13 @@
 id: "living-alone-guide"
 title: "独居生活指南"
-subtitle: "一个人住的日常运转、安全底线与应急系统"
+subtitle: "一个人住，先把生活底线搭起来"
 version: "1.2.0"
 author: "知我实验室 / SentioLab"
 publisher: "知我实验室"
 license: "CC BY-NC-SA 4.0"
 date: "2026-08"
 language: "zh-CN"
+cover_image: "assets/cover.png"
 summary: "涵盖租房、安全、健康、预算、饮食、维修、收纳及应急处置的独居全流程实操指南。把独居生活拆成可以判断、可以执行、可以回查的动作。"
 
 design:

@@ -7,13 +7,13 @@ from engine.config import BookConfig
 
 READER_README_TEMPLATE = """# 《独居生活指南》 🏠
 
-> **一个人住的日常运转、安全底线与应急系统。**  
+> **一个人住，先把生活底线搭起来。**  
 > 独居不要求你永远不出问题，而是出问题时知道先做什么、何时停止自行处理、向谁求助。  
 > 本手册将复杂的独居生活拆解为 **可以判断、可以执行、可以回查** 的标准化生活工具。
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-orange.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 [![Version](https://img.shields.io/badge/Version-v1.2.0-blue.svg)](#-版本与更新)
-[![Pages](https://img.shields.io/badge/PDF%20Pages-84P-brightgreen.svg)](dist/living-alone-guide/living-alone-guide.pdf)
+[![Pages](https://img.shields.io/badge/PDF%20Pages-131P-brightgreen.svg)](dist/living-alone-guide/living-alone-guide.pdf)
 [![Build Status](https://github.com/{github_repo}/actions/workflows/publish.yml/badge.svg)](https://github.com/{github_repo}/actions/workflows/publish.yml)
 
 ---

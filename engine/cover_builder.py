@@ -234,8 +234,17 @@ body {{
 
 
 def build_cover(config: BookConfig, output_dir: Path) -> Path:
-    """Build cover HTML, render to PDF and PNG."""
+    """Build or copy cover image for the book."""
     output_dir.mkdir(parents=True, exist_ok=True)
+    cover_png = output_dir / f"{config.id}_cover.png"
+
+    # If book provides custom/official cover image, use it directly
+    if config.cover_image and config.cover_image.exists():
+        import shutil
+        shutil.copy(config.cover_image, cover_png)
+        print(f"✓ Official cover copied: {cover_png}")
+        return cover_png
+
     engine_dir = Path(__file__).resolve().parent
     fonts_dir = engine_dir / "fonts"
 

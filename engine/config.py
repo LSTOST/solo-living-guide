@@ -115,6 +115,7 @@ class BookConfig:
     design: BookDesign = field(default_factory=BookDesign)
     chapters: list[Path] = field(default_factory=list)
     assets_dir: Path | None = None
+    cover_image: Path | None = None
     outputs: dict[str, bool] = field(default_factory=lambda: {"pdf": True, "epub": True, "web": True})
 
     @classmethod
@@ -157,6 +158,14 @@ class BookConfig:
             if assets_candidate.exists():
                 assets_d = assets_candidate
 
+        cover_img_p = None
+        if "cover_image" in raw:
+            candidate = book_dir / str(raw["cover_image"])
+            if candidate.exists():
+                cover_img_p = candidate
+        elif assets_d and (assets_d / "cover.png").exists():
+            cover_img_p = assets_d / "cover.png"
+
         return cls(
             book_dir=book_dir,
             id=str(raw.get("id", book_dir.name)),
@@ -172,5 +181,6 @@ class BookConfig:
             design=design,
             chapters=chapter_paths,
             assets_dir=assets_d,
+            cover_image=cover_img_p,
             outputs=raw.get("outputs", {"pdf": True, "epub": True, "web": True}) if isinstance(raw.get("outputs"), dict) else {"pdf": True, "epub": True, "web": True},
         )
