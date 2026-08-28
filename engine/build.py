@@ -14,10 +14,11 @@ from engine.config import BookConfig
 from engine.cover_builder import build_cover
 from engine.pdf_builder import build_pdf
 from engine.epub_builder import build_epub
+from engine.web_builder import build_web
 from engine.catalog_builder import build_catalog
 
 
-def build_single_book(book_dir: Path, output_base: Path, pdf: bool = True, epub: bool = True, cover: bool = True) -> None:
+def build_single_book(book_dir: Path, output_base: Path, pdf: bool = True, epub: bool = True, cover: bool = True, web: bool = True) -> None:
     print(f"\n==========================================")
     print(f"📖 Building Book: {book_dir.name}")
     print(f"==========================================")
@@ -35,6 +36,14 @@ def build_single_book(book_dir: Path, output_base: Path, pdf: bool = True, epub:
 
     if epub:
         build_epub(config, book_dist, cover_png)
+
+    if web:
+        build_web(
+            config,
+            output_base,
+            quark_url="https://pan.quark.cn/s/8defa2353e6f?pwd=WRan",
+            baidu_url="https://pan.baidu.com/s/1DbZaBizoI5hpv1_8Kakmkw?pwd=fque",
+        )
 
 
 def main() -> int:

@@ -13,22 +13,28 @@ READER_README_TEMPLATE = """# 《独居生活指南》 🏠
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-orange.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 [![Version](https://img.shields.io/badge/Version-v1.2.0-blue.svg)](#-版本与更新)
-[![Pages](https://img.shields.io/badge/PDF%20Pages-131P-brightgreen.svg)](dist/living-alone-guide/living-alone-guide.pdf)
+[![Pages](https://img.shields.io/badge/PDF%20Pages-131P-brightgreen.svg)](https://pan.quark.cn/s/8defa2353e6f?pwd=WRan)
 [![Build Status](https://github.com/{github_repo}/actions/workflows/publish.yml/badge.svg)](https://github.com/{github_repo}/actions/workflows/publish.yml)
 
 ---
 
 <p align="center">
-  <img src="dist/living-alone-guide/living-alone-guide_cover.png" width="460" alt="《独居生活指南》封面预览" style="box-shadow: 0 4px 16px rgba(0,0,0,0.1); border-radius: 6px;">
+  <img src="dist/living-alone-guide/living-alone-guide_cover.png" width="440" alt="《独居生活指南》官方封面" style="box-shadow: 0 4px 18px rgba(0,0,0,0.12); border-radius: 8px;">
 </p>
 
-## 📥 免费下载与阅读
+## 📥 免费获取与在线阅读
 
-| 格式 | 特点 | 下载 / 访问链接 |
+本手册为完全开放的公益数字小书，提供 **网页在线阅读** 与 **网盘全量打包下载（PDF + EPUB）**：
+
+| 获取通道 | 包含格式与特性 | 访问 / 下载直达 |
 | :--- | :--- | :--- |
-| 📄 **出版级 PDF** | 84页完整排版 · 11幅高清插画 · 结构化书签目录 · 适合电脑/平板阅读与打印 | 👉 **[点击直接下载 PDF](dist/living-alone-guide/living-alone-guide.pdf)** |
-| 📱 **EPUB 电子书** | 流式排版 · 字体字号自适应 · 适合手机、微信读书、Apple Books、Kindle | 👉 **[点击直接下载 EPUB](dist/living-alone-guide/living-alone-guide.epub)** |
-| 📂 **Markdown 源码** | 开源透明 · 支持 Git Fork · 支持本地 Obsidian / Logseq 知识库导入 | 👉 **[浏览全书章节源码](books/living-alone-guide/content/)** |
+| 🌐 **网页在线阅读版** | 即开即读 · 手机/平板/电脑自适应 · 目录导航 | 👉 **[点击立即在线阅读](https://lstost.github.io/solo-living-guide/)** |
+| ⚡ **夸克网盘极速下载** | 131页高清出版级 PDF（带大纲插画）+ EPUB 电子书 | 👉 **[前往夸克网盘下载](https://pan.quark.cn/s/8defa2353e6f?pwd=WRan)** *(提取码: `WRan`)* |
+| ☁️ **百度网盘备用下载** | 131页高清出版级 PDF（带大纲插画）+ EPUB 电子书 | 👉 **[前往百度网盘下载](https://pan.baidu.com/s/1DbZaBizoI5hpv1_8Kakmkw?pwd=fque)** *(提取码: `fque`)* |
+
+> 💡 **格式建议**：
+> - **PDF 格式（131页）**：包含完整手绘封面、11幅章节插画、版式排版与结构化书签，最适合在电脑、iPad 或打印阅读。
+> - **EPUB 格式**：流式自适应排版，最适合导入手机、微信读书、Apple Books 或 Kindle 阅读。
 
 ---
 
